@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>AI Voice Agent</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet"
+          href="/static/css/style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+
+    <header>
+
+        <h1>🤖 AI Voice Agent</h1>
+
+        <p>
+            Real-Time AI Conversation using Groq Cloud API
+        </p>
+
+    </header>
+
+
+    <!-- Status -->
+
+    <section class="status-card">
+
+        <h2>Status</h2>
+
+        <div id="status">
+
+            Ready
+
+        </div>
+
+    </section>
+
+
+    <!-- Avatar -->
+
+    <section class="avatar-section">
+
+        <div id="avatar">
+
+            🤖
+
+        </div>
+
+    </section>
+
+
+    <!-- Chat -->
+
+    <section class="chat-section">
+
+        <div id="chat-box">
+
+        </div>
+
+    </section>
+
+
+    <!-- Buttons -->
+
+    <section class="controls">
+
+        <button id="startBtn">
+            📞 Start Call
+        </button>
+
+        <button id="stopBtn">
+            ☎ End Call
+        </button>
+
+        <button id="newChatBtn">
+            🔄 New Conversation
+        </button>
+
+    </section>
+
+
+    <!-- Call Information -->
+
+    <section class="call-info">
+
+        <h3>📞 Call Duration</h3>
+
+        <div id="callTimer">
+
+            00:00:00
+
+        </div>
+
+    </section>
+
+
+    <hr>
+
+
+    <!-- Instructions -->
+
+    <div class="instructions">
+
+        <p>
+
+            🎤 Speak naturally after pressing
+            <strong>Start Call</strong>.
+
+        </p>
+
+    </div>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        AI Voice Agent | FastAPI | Groq Cloud
+
+    </footer>
+
+</div>
+
+
+<!-- JavaScript -->
+
+<script src="/static/js/app.js"></script>
+
+</body>
+
+</html>
